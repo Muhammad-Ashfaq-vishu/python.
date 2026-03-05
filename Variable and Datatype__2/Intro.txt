@@ -1,0 +1,22 @@
+in Chapter 2 you will  learn to store information in variables and work 
+with text and numerical values.
+also you’ll learn about the dif￾ferent kinds of data you can work with in 
+your Python programs. You’ll also learn how 
+to store your data in variables and how to use 
+those variables in your programs.
+
+like this
+message = "Hello Python world!"
+print(message)
+
+Str = 'Ashfaq_vishu'
+print(str)   
+
+float = 12.23
+print(float)
+
+num = 12
+print(num)
+
+bool = true/false
+print(bool)

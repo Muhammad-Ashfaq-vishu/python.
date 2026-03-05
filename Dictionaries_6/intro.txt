@@ -1,0 +1,14 @@
+In this chapter you’ll learn how to use 
+Python’s dictionaries, which allow you to 
+connect pieces of related information. You’ll 
+learn how to access the information once it’s 
+in a dictionary and how to modify that information. 
+
+
+# we wrtie dict in a key value pair
+
+for example 
+dict = {
+    "name": "Vishu",
+    "age" : 19
+}

@@ -1,0 +1,23 @@
+In this chapter you’ll learn to write conditional tests, which allow you to 
+check any condition of interest. You’ll learn to write simple if statements, 
+and you’ll learn how to create a more complex series of if statements to 
+identify when the exact conditions you want are present. You’ll then apply 
+this concept to lists, so you’ll be able to write a for loop that handles most 
+items in a list one way but handles certain items with specific values in a 
+different way
+
+
+The following short example shows how if tests let you respond to special 
+situations correctly. Imagine you have a list of cars and you want to print 
+out the name of each car. Car names are proper names, so the names of 
+most cars should be printed in title case. However, the value 'bmw' should 
+be printed in all uppercase. The following code loops through a list of car 
+names and looks for the value 'bmw'. Whenever the value is 'bmw', it’s printed 
+in uppercase instead of title case:
+
+cars = ['audi', 'bmw', 'subaru', 'toyota']
+for car in cars:
+  if car == 'bmw':
+ print(car.upper())
+ else:
+ print(car.title())
